@@ -1,5 +1,18 @@
 # Controle de Acesso
 
+- **Disciplina:** Aplicações para Dispositivos Móveis — Faculdade Impacta
+- **Professor:** Prof. Dr. Uedson Reis
+- **Data de entrega:** 03/12/2026
+- **Opção escolhida:** Opção 2 — App de controle de acesso com 3 telas (login, listagem, cadastro/atualização de usuário), usando armazenamento local com AsyncStorage
+
+## Integrantes
+
+- Thabata Leite
+- Rebeca Assis
+- Juan Almeida
+
+## Sobre o projeto
+
 Aplicativo mobile de controle de acesso feito com Expo (React Native + TypeScript). Permite autenticar usuários e gerenciar o cadastro deles, com os dados guardados localmente no dispositivo via AsyncStorage (chave `@users`).
 
 Na primeira execução, são gravados 3 usuários de exemplo, todos com a senha `123456`:
